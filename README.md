@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2496ED&height=200&section=header&text=Chandrashekhar%20Dhakad&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Chandrashekhar Dhakad"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,100:7C3AED&height=200&section=header&text=Chandrashekhar%20Dhakad&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Chandrashekhar Dhakad"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="DevOps Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=900&color=0D9488&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="DevOps Engineer"/>
 
 </div>
 
-Hi, I am Chandrashekhar Dhakad. My focus is DevOps: AWS, Linux, Docker, Kubernetes, Terraform and Jenkins.
+## 👨‍💻 About Me
+
+Hi, I am Chandrashekhar Dhakad. My focus is DevOps: building, automating and running applications with AWS, Linux, Docker, Kubernetes, Terraform and Jenkins.
+
+<img src="./terminal.svg" width="100%" alt="Terminal: Chandrashekhar Dhakad. AWS, Linux, Docker, Kubernetes, Terraform. Build, Automate, Deploy, Monitor."/>
 
 ---
 
@@ -15,6 +19,20 @@ Hi, I am Chandrashekhar Dhakad. My focus is DevOps: AWS, Linux, Docker, Kubernet
 <div align="center">
 <img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,kubernetes,terraform,jenkins,prometheus,grafana" width="420" alt="AWS, Linux, Git, GitHub, Docker, Kubernetes, Terraform, Jenkins, Prometheus, Grafana"/>
 </div>
+
+### 🧰 About the Tools
+
+| Tool | What it does |
+|---|---|
+| **AWS** | Cloud servers, storage and networking |
+| **Linux** | Operating system that runs most servers |
+| **Git and GitHub** | Version control and collaboration |
+| **Docker** | Packages an app with its dependencies into a container |
+| **Kubernetes** | Deploys, scales and restarts containers |
+| **Terraform** | Creates infrastructure from code |
+| **Jenkins** | Automates build, test and deployment |
+| **Prometheus** | Collects metrics and raises alerts |
+| **Grafana** | Shows metrics on dashboards |
 
 ## 🔄 My DevOps Workflow
 
@@ -49,4 +67,4 @@ Ek line me project kya hai.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2496ED,100:0f2027&height=110&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0D9488&height=110&section=footer" width="100%" alt=""/>
