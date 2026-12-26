@@ -36,7 +36,7 @@ Hi, I am Chandrashekhar Dhakad. My focus is DevOps: building, automating and run
 
 ## 🔄 My DevOps Workflow
 
-<img src="./pipeline(2).svg" width="100%" alt="DevOps loop: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor"/>
+<img src="./pipeline.svg" width="100%" alt="DevOps loop: Plan, Code, Build, Test, Release, Deploy, Operate, Monitor"/>
 
 <!-- EXPERIENCE: apni details bharo, phir is comment ki pehli aur aakhri line hata do
 ---
